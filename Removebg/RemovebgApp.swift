@@ -11,7 +11,7 @@ import SwiftUI
 struct RemovebgApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavScreen()
         }
     }
 }
