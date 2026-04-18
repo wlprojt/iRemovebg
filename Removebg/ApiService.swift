@@ -12,7 +12,7 @@ class ApiService {
 
     static let shared = ApiService()
 
-    private let baseURL = "https://removebg-production-556e.up.railway.app/remove-bg/" // 🔥 change to your API
+    private let baseURL = "http://127.0.0.1:8000/remove-bg/" // 🔥 change to your API
 
     func removeBackground(
         image: UIImage
